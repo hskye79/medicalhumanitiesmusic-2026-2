@@ -16,6 +16,10 @@ This scene recalls our class discussion of listening. While hearing the melody l
 
 Read through Arthur Frank’s three types, the clearest illness narrative in the film belongs to Ga-yul rather than to Jin-tae. After the accident, Ga-yul abandons the piano and withdraws from public life, a silence close to Frank’s chaos narrative, in which suffering cannot yet be told as a story. The Hungarian Dance scene is the turning point: by pressing the first keys herself, Ga-yul returns to the instrument she had given up, and the music begins a story she has not put into words. Afterward she does not simply reclaim her former career but starts again from the simple “Chopsticks” and its variations, which makes her story closer to a quest narrative, in which a changed body finds a new relationship with music, than to a restitution narrative that restores what was lost. Jin-tae’s autism, by contrast, is never framed as something to be cured, so his story fits none of the three types neatly and is shaped instead around achievement.
 
+## My Funeral Music
+
+At my funeral, I would like [“Endangered Love” (멸종위기사랑)](https://www.youtube.com/watch?v=19oT04OuBhg) by Lee Chanhyuk to be played. The song comes from his 2025 second studio album *EROS* and is known for its gospel-inspired sound, with a choir that bursts in alongside his voice. Although it sings about a love that is disappearing, it greets that ending like a celebration rather than a tragedy, and that is how I hope my own farewell will feel. I want my friends and family to sing along, move to the rhythm, and remember me with smiles instead of bowed heads.
+
 <img src="./lee-jungsu.png" alt="Blue light on the left and orange light on the right overlap above piano keys." style="width:50%;" />
 
 
@@ -27,7 +31,6 @@ Read through Arthur Frank’s three types, the clearest illness narrative in the
 
 프랭크의 질환서사 세 유형으로 읽으면, 이 영화에서 질환서사가 가장 뚜렷하게 움직이는 인물은 진태보다 한가율이다. 사고 뒤 가율은 피아노를 그만두고 사람들 앞에서 모습을 감추는데, 이 침묵은 고통을 아직 이야기로 엮지 못하는 혼돈 서사에 가깝다. 「헝가리 무곡 제5번」 장면은 그 전환점으로, 가율은 스스로 첫 건반을 누르며 놓았던 악기로 돌아오고, 음악은 가율이 말로 꺼내지 못한 이야기를 먼저 시작한다. 이후 가율은 예전 경력을 그대로 되찾는 대신 쉬운 「젓가락 행진곡」과 그 변주부터 다시 치기 시작하는데, 이는 잃은 것을 되돌리는 복원 서사보다 달라진 몸으로 음악과 새로운 관계를 맺는 탐구 서사에 가깝다. 반면 진태의 자폐는 영화에서 치료해야 할 대상으로 그려지지 않기 때문에, 그의 이야기는 세 유형 어디에도 딱 들어맞지 않고 성취를 중심으로 짜여 있다.
 
+## 나의 장례식 음악
 
-
-
-
+내 장례식에서는 이찬혁의 [「멸종위기사랑」](https://www.youtube.com/watch?v=19oT04OuBhg)이 연주되었으면 한다. 이 곡은 2025년 정규 2집 『EROS』에 실린 곡으로, 코러스와 함께 터져 나오는 가스펠 사운드가 특징이다. '사라져 가는 사랑'을 노래하면서도 그 끝을 비극이 아니라 축제처럼 맞이하는 분위기가, 내가 바라는 작별의 모습과 닮아 이 곡을 골랐다. 나를 보내러 온 친구들과 가족들이 고개를 숙이고 울기보다, 함께 따라 부르고 몸을 흔들며 웃는 얼굴로 나를 기억해 주었으면 한다.
