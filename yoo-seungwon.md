@@ -16,6 +16,10 @@ Cha Do-hyun's illness narrative in *Kill Me, Heal Me* gradually moves from resti
 
 <img src="./yoo-seungwon.png" alt="In a dark room, a man stands in front of a shattered mirror. Each fragment reflects his face with a different expression, including anger, sadness, fear, and a smile. Blue sound waves extend from near his ear, while the entire scene has a cold and gloomy atmosphere." style="width:50%;" />
 
+## My Funeral Music
+
+I would like Coldplay's [*Viva La Vida*](https://youtu.be/dvgZkm1xWPE) to be played at my funeral. Although the song reflects on past glory and loss, its grand string melodies and powerful rhythm paradoxically convey a strong sense of vitality. Rather than having my death remembered only with sadness, I hope it becomes an occasion to reflect on and celebrate the life I have lived. Through this song, I would like those who remember me to cherish the moments we shared and continue living their own lives with energy and courage.
+
 # 킬미, 힐미
 
 드라마 《킬미, 힐미》는 해리성 정체감 장애를 겪는 차도현의 내면적 갈등과 치유 과정을 다룬다. 신세기는 차도현의 여러 인격 중 하나로, 차도현이 잊고 있는 어린 시절의 기억을 간직하고 있다. 오리진은 차도현의 치료를 돕는 정신건강의학과 의사로, 차도현뿐만 아니라 신세기와도 감정적으로 얽히게 되는 인물이다. OST [《환청》](https://youtu.be/tVoE9_eN8TE?si=qwnX3LFs3nNaX0eX)은 장재인의 몽환적인 보컬과 나쑈의 강렬한 랩을 대비시켜 인물의 복잡한 내면을 표현한다. 특히 신세기가 오리진에게 고백하는 장면에서는 전주가 흐르다가 고백 직후 장재인의 보컬이 등장하며 감정적 여운을 강조한다. 이 장면은 처음에는 단순한 사랑 고백처럼 보이지만, 이후 신세기가 차도현이 잃어버린 어린 시절의 기억을 간직하고 있다는 사실이 밝혀지면서 새로운 의미를 갖는다. 따라서 《환청》은 인물의 감정을 전달하는 동시에 기억의 단절과 정체성의 혼란이라는 드라마의 중심 주제를 드러내는 역할을 한다. 해리성 정체감 장애(DID)는 기억의 공백을 동반하기도 한다. 이러한 점에서 음악을 통해 기억상실장애를 표현한 [《더 뮤직 네버 스톱드》](./kim-donghwa.md)와도 연관 지어 살펴볼 수 있다.
@@ -23,3 +27,7 @@ Cha Do-hyun's illness narrative in *Kill Me, Heal Me* gradually moves from resti
 《킬미, 힐미》 속 차도현의 질환서사는 복원과 혼돈에서 점차 탐구로 나아간다. 초반의 차도현은 다른 인격들을 통제하여 일상을 되찾으려 하지만, 반복되는 기억의 단절과 정체성의 혼란 속에서 자신의 삶에 대한 통제력을 잃는다. 그러나 [14화](https://youtu.be/pRuZWORmgM4?si=TNSPs_B4-LFnud2T)에서 어린 시절의 기억과 신세기의 기억을 되찾으며, 과거 아버지에게 학대당했던 아이가 오리진이었다는 사실을 깨닫는다. 이 장면에 삽입된 「환청」의 강렬한 랩과 몰아치는 리듬은 잊고 있던 기억을 마주하는 차도현의 심리적 혼란과 고통을 부각한다. 이때 음악은 혼돈을 청각적으로 드러내는 동시에, 차도현이 자신의 과거와 다른 인격의 존재를 이해해 나가는 탐구 서사로의 전환을 강조하는 역할을 한다.
 
 <img src="./yoo-seungwon.png" alt="어두운 공간에서 한 남자가 깨진 거울을 바라보고 있다. 거울의 여러 조각에는 같은 남자의 얼굴이 분노, 슬픔, 두려움, 미소 등 서로 다른 표정으로 비친다. 남자의 귀 옆에는 푸른빛의 음파가 퍼져 있으며, 전체적으로 차갑고 어두운 분위기를 띤다." style="width:50%;" />
+
+## 나의 장례식 음악
+
+내 장례식에서는 Coldplay의 [「Viva La Vida」](https://youtu.be/dvgZkm1xWPE)가 흘러나왔으면 한다. 이 곡은 과거의 영광과 상실을 이야기하지만, 웅장한 현악기 선율과 힘찬 리듬을 통해 역설적으로 삶의 생동감을 느끼게 한다. 나의 죽음이 마냥 슬픈 일로 기억되기보다는 내가 살아온 삶을 돌아보고 기념하는 계기가 되었으면 좋겠다. 나를 기억하는 사람들에게 이 곡을 들려주며, 슬픔보다는 함께했던 순간들을 떠올리고 각자의 삶을 힘차게 살아가기를 바란다는 메시지를 전하고 싶다.
