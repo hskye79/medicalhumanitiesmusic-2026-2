@@ -16,6 +16,10 @@ I interpret music in *A Late Quartet* (2012) as a way of making the effects of P
 
 Peter's illness narrative in *A Late Quartet* moves from restitution toward quest. After his Parkinson's diagnosis he still intends to play the final concert as he always has, which resembles a restitution narrative in which he can remain his former self as long as his body holds out. During the final concert, however, he feels the strain while playing the String Quartet No. 14, stops, and hands his seat to his successor. The seven movements, written to be played without pause, continue after Peter steps away, and in this scene the music does not hide his loss but lets us hear a moment of quest in which he lets go of perfectionism and acknowledges what he has lost.
 
+## My Funeral Music
+
+At my funeral, I would like ["I'mma Do" (아마두) by Yumdda, Deepflow, Paloalto, The Quiett, and Simon Dominic](https://www.youtube.com/watch?v=LHUAmHYOXFM) to be played. The song came out in the winter of my second year of high school, and hearing it brings back, with the same feeling, the days when I stayed up all night during exam periods, did badly on the test the next day, and still laughed it off with my friends. These days I save it for hard moments, listening sparingly so that those happy memories do not fade. So on that day, when I am finally free, I hope it will be played as much as anyone likes, and that the friends who laughed with me then will listen with a smile rather than sorrow.
+
 # 마지막 4중주
 
 <img src="./kim-yongmin.png" alt="어두운 무대에서 세 연주자가 바이올린 두 대와 비올라를 연주하고, 따뜻한 조명 아래 비어 있는 넷째 의자에는 첼로가 기대어 있고 활은 보면대에 놓여 있다." style="width:50%;" />
@@ -23,3 +27,7 @@ Peter's illness narrative in *A Late Quartet* moves from restitution toward ques
 영화 《마지막 4중주》(2012)에서 음악은 파킨슨병이 피터의 삶에 미치는 영향을 매우 구체적으로 드러내는 장치로 사용되었다고 생각한다. 첼로 연주는 그의 직업이자 정체성이기 때문에 연주를 계속하기 어려워진다는 것이 결국엔 신체적 변화와 함께 자신의 역할을 잃을 수 있다는 불안을 뜻한다. 그리고 네 연주자가 서로 호흡을 맞춰야 하는 현악4중주의 특성은 한 사람의 질병이 동료들과의 관계에도 영향을 준다는 점을 부각한다. 중단 없이 이어지는 베토벤 현악 4중주 14번(Op. 131)의 일곱 악장은 이런 변화 속에서도 삶과 관계가 계속된다는 의미로 읽을 수 있다. 따라서 이 작품의 음악은 질병의 증상을 직접 흉내 내기보다는 질병으로 흔들리는 정체성과 공동체의 관계를 표현한다고 본다. 질병이 한 사람의 정체성과 관계를 흔드는 또 다른 영화 [《뷰티풀 마인드》](./ko-yeongwoo.md)와 함께 읽으면 좋다. 베토벤의 [현악 4중주 14번 전곡 연주](https://www.youtube.com/watch?v=NdDNeMIvhIo)를 들어 볼 수 있다.
 
 《마지막 4중주》 속 피터의 질환서사는 복원 서사에서 탐구 서사로 옮겨 간다. 파킨슨병 진단을 받은 뒤에도 그는 마지막 공연만큼은 예전처럼 연주하려 하는데, 이는 몸이 버텨 주기만 하면 예전의 자신으로 남을 수 있다는 복원 서사에 가깝다. 그러나 마지막 공연에서 현악 4중주 14번을 연주하던 그는 무리를 느끼고 연주를 멈춘 뒤 후임 첼리스트에게 자리를 넘긴다. 쉬지 않고 이어지도록 쓰인 일곱 악장은 피터가 물러난 뒤에도 계속되고, 이 장면에서 음악은 그의 상실을 감추지 않으면서 완벽주의를 내려놓고 상실을 인정하는 탐구의 순간을 들려준다.
+
+## 나의 장례식 음악
+
+내 장례식에서는 염따, 딥플로우, 팔로알토, 더콰이엇, 사이먼 도미닉의 [「아마두」](https://www.youtube.com/watch?v=LHUAmHYOXFM)가 흘러나왔으면 한다. 고등학교 2학년 겨울에 나온 이 곡을 들으면, 시험 기간에 밤을 새우고 다음 날 시험을 망친 뒤에도 친구들과 낄낄대던 때가 그때의 기분 그대로 떠오른다. 지금은 그 행복했던 시간이 흐려질까 봐 힘들 때만 꺼내 들으며 아껴 두는 곡이다. 그래서 모든 것에서 자유로워진 그날만큼은 이 곡을 마음껏 틀어 주었으면 하고, 그때 함께 웃던 친구들도 슬퍼하기보다 그 시절처럼 웃으며 들어 주었으면 좋겠다.
