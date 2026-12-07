@@ -19,6 +19,8 @@ Helfgott's illness narrative in Shine moves from restitution, collapses into cha
 
 In Shine, the richer the music becomes, the more the audience admires the performance and watches Helfgott from a step removed. In Sound of Metal, the sound thins out and finally disappears, so the audience feels Ruben's muffled, sealed-off world directly. In the end, a film that adds sound shows illness as something beautiful but leaves a distance, while a film that strips sound away gives up that beauty and brings the experience of illness closer to the viewer.
 
+At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1) to be played. I have listened to this song since my last year of high school. Whenever I was exhausted, I would put it on, and it helped me get through the hardest times. I would like to recommend this song to students preparing for exams who have a lot on their minds. If you listen to it when things are at their hardest, it will help you not look back in anger. ## My Funeral Music
+
 # 샤인
 
 <img src="./kim-kwanwoo.png" alt="차갑고 어두운 푸른 조명이 깔린 텅 빈 늦은 밤 식당. 앞쪽에 뚜껑이 열린 업라이트 피아노가 있고 건반이 희미하게 빛난다. 뒤로는 물결무늬 푸른 유리벽이 은은하게 일렁이고, 멀리 작은 주방 창이 창백하게 빛나며, 따뜻한 램프 불빛 하나가 주황빛 웅덩이를 만든다. 곧 소리가 정적을 깰 것 같은 조용하고 팽팽한 분위기. 어두운 조명, 절제된 푸른 색감, 단순한 회화풍 형태." style="width:50%;" />
@@ -28,3 +30,5 @@ In Shine, the richer the music becomes, the more the audience admires the perfor
 《샤인》 속 헬프갓의 질환서사는 복원에서 혼돈으로 무너졌다가 탐구로 천천히 옮겨 가는 쪽에 가깝다. 어린 시절의 그는 아버지가 바라는 성공을 이루면 되돌아갈 곳이 있다고 믿었기에 복원의 틀 안에 있었다. 하지만 「라흐마니노프 협주곡 3번」을 마치고 쓰러지는 장면에서 그 믿음은 깨지고, 이후 그의 삶은 앞뒤가 맞지 않는 말과 오랜 공백으로 이어지는 혼돈에 놓인다. 협주곡은 그 쓰러짐을 막지 못하고 오히려 정점에서 터뜨리는 소리가 된다. 반면 식당에서 「왕벌의 비행」을 치는 장면에서는 음악이 그의 흩어진 말을 대신해 주고, 이 연주가 사람들과 다시 이어지는 통로가 되면서 그는 병을 지닌 채 살아갈 길을 찾는 탐구로 넘어간다. 이 장면에서 음악은 병을 가려 주는 배경이 아니라, 그가 세상에 말을 거는 방식이 되어 서사의 방향을 바꾼다.
 
 《샤인》에서는 음악이 풍성해질수록 관객이 연주에 감탄하며 한 발 떨어져 헬프갓을 바라보게 되지만, 《사운드 오브 메탈》에서는 소리가 줄어들다 사라지면서 관객이 루벤이 겪는 먹먹함을 직접 느끼게 된다. 결국 소리를 더하는 영화는 병을 아름답게 보여 주는 대신 거리감을 남기고, 소리를 덜어내는 영화는 아름다움을 내려놓는 대신 병의 경험을 관객 가까이로 끌어온다.
+
+내 장례식에서는 Oasis의 [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1)가 연주되었으면 좋겠다. 나는 이 곡을 고3 때부터 들었다. 지칠 때마다 들으며 가장 힘들었던 때를 버티게 해준 곡이다. 나는 걱정거리가 많은 수험생들에게 이 노래를 추천하고 싶다. 가장 힘들 때 들으면, 화 속에서 돌아보지 않도록 해 줄 것이다. ## 나의 장례식 음악
