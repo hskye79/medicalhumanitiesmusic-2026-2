@@ -16,6 +16,8 @@ The illness narrative in Rain Man begins as a chaos narrative but gradually deve
 
 [Rain Man (Original Score) "Iko Iko"](https://www.youtube.com/watch?v=IJj3lTvXeR0&list=RDIJj3lTvXeR0&start_radio=1)
 
+I would like Guns N’ Roses’ [November Rain](https://www.youtube.com/watch?v=8SbUC-UaAxE&list=RD8SbUC-UaAxE&start_radio=1) to be played at my funeral. It is a song I personally love, but I chose it especially because the juxtaposition of the lyrics “Sometimes I need some time on my own” and “Everybody needs somebody” seems to capture a profoundly paradoxical moment: the desire to be alone, while at the same time not wanting to be alone at all.
+
 <img src="./bae-gunwoong.png" alt="A landscape set on a twilight road after the rain, where streaks of rain turn into numbers and the stars in the sky form orderly patterns." style="width:75%;" />
 
 # 《레인맨》
@@ -25,3 +27,5 @@ The illness narrative in Rain Man begins as a chaos narrative but gradually deve
 《레인맨》의 질환 서사는 처음에는 혼돈 서사(chaos narrative) 에 가깝지만, 점차 탐색 서사(quest narrative) 로 변화한다. 레이먼드의 자폐는 치료되거나 극복되지 않기 때문에 복원 서사로 읽기 어렵습니다. 특히 형 찰리가 장거리 여행을 하며 레이먼드를 이해하게 되는 과정은 장애를 문제로 보기보다 새로운 인간관계와 자기 성찰의 계기로 받아들이는 탐색 서사의 특징을 보여줍니다. 라스베이거스 장면에서 음악은 두 형제 사이의 긴장을 완화하고 정서적 유대감을 형성하는 매개 역할을 하며, 관객이 그들의 관계 변화를 감정적으로 경험하도록 돕습니다. 결과적으로 영화의 핵심 변화는 레이먼드의 회복이 아니라 찰리의 성장에 있습니다.
 
 [Rain Man (Original Score) "Iko Iko"](https://www.youtube.com/watch?v=IJj3lTvXeR0&list=RDIJj3lTvXeR0&start_radio=1)
+
+내 장례식에서는 Guns N' Roses의 [November Rain](https://www.youtube.com/watch?v=8SbUC-UaAxE&list=RD8SbUC-UaAxE&start_radio=1)가 연주되었으면 한다. 개인적으로 좋아하는 음악이기도 하며, "Sometimes I need some time in my own", "Everybody needs somebody"라는 가사가 병치되어 혼자가 되길 원하지만 그러길 원치 않는 역설적 순간을 표현하는 것만 같아 이 노래를 선택하였다. 
