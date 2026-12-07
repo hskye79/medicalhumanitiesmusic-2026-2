@@ -15,9 +15,13 @@ Reading [another reflection on CODA](./yoon-heechan.md) alongside this text offe
 
 <img src="./yi-seungah.png" alt="A girl sings and signs under warm stage lighting. Three family members smile as they watch her from the audience." style="width:50%;" />
 
+Of Frank’s three narrative types, I think the story of Ruby and her family in *CODA* comes closest to a quest narrative. During her Berklee audition, Ruby sees her family in the balcony and begins signing the lyrics as she sings “Both Sides, Now.” This scene stayed with me because Ruby often interprets other people’s words for her family, but this time she uses the song to tell them how she feels. I think singing and signing at the same time helps her family understand a little better why she wants to sing.
+
 # 코다
 
 《코다》는 청각장애를 가진 부모와 오빠를 둔 청인 소녀인 루비에 관한 이야기다. 루비는 가족 중 유일하게 소리를 들을 수 있어, 가족들의 의사소통과 생업을 도우며, 노래에 재능이 있어 음악을 공부하고자 하는 꿈을 꾸지만, 가족을 도우며 책임감을 지고, 동시에 자신의 꿈을 이루기 위해 갈등하는 과정을 그린다. 영화는 루비가 자신의 꿈을 향해 나아가며 가족들이 서로의 상황을 이해하고 성장하는 모습을 담고 있다. [“Both Sides, Now”](https://www.youtube.com/watch?v=S3jN92J7fbg) 를 부르며 청인인 루비와 그의 가족들이 서로를 이해한다는 것이 좋았다.
 같은 영화에 대한 [다른 글](./yoon-heechan.md)과 함께 읽으면, 영화 속 청각장애와 음악의 관계를 다양한 관점에서 생각해 볼 수 있다.
 
 <img src="./yi-seungah.png" alt="따뜻한 조명 아래 소녀가 노래하며 수화를 하고 있다. 객석의 가족 세 명은 미소를 지으며 소녀를 바라보고 있다." style="width:50%;" />
+
+프랭크의 세 가지 유형 가운데 탐구 서사에 가깝지 않을까 싶다. 버클리 음대 오디션에서 루비는 객석의 가족을 발견하고 「Both Sides, Now」를 부르며 가사 내용을 수어로도 전한다. 그동안 가족을 위해 다른 이들의 말을 통역해 온 루비가 이 장면에서는 수어로 자신의 마음을 들려준다는 사실이 인상 깊었다. 가족도 그 노래를 함께 경험하면서 루비에게 음악이 어떤 의미인지 조금 더 이해하게 된다는 점에서, 이 장면은 서로를 새로이 알아 가는 과정을 보여 준다.
