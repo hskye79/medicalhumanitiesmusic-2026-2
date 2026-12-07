@@ -24,3 +24,14 @@ David’s illness narrative in *Shine* moves from the pressure of a restitution 
 영화 《샤인》에서 세르게이 라흐마니노프(1873–1943)의 피아노 협주곡 3번은 주인공의 연주 실력을 보여주는 음악적 소품을 넘어, 그의 정신적 중압감과 붕괴를 시청각적으로 형상화하는 핵심 장치로 작용한다. 아버지의 권위주의적인 태도와 완벽주의적 강박 속에서 주인공은 '악마의 곡'이라고 불리는 이 협주곡을 연주하기 위해 자신의 정신적·육체적 에너지를 한계까지 몰아붙인다. 특히 연주가 절정에 이르면서 빠르게 몰아치는 템포와 복잡하고 밀도 높은 음의 전개는 주인공의 극한에 달한 긴장과 불안정한 심리 상태를 청각적으로 드러낸다. 광기 어린 절정에 달하는 음악은 단순히 연주자의 기교를 과시하는 것이 아니라, 그가 감당해야 했던 심리적 압박과 내면의 붕괴를 보여준다.
 또한 연주 직후 주인공이 무대에서 쓰러지는 장면은 음악이 예술적 열정과 성취를 상징하는 동시에 고통과 질병을 드러내는 비극적 매체가 될 수 있음을 보여준다. 다만 영화가 보여주는 '천재와 광기'의 연결을 예술적 성취를 위한 필연적인 대가로 받아들여서는 안 된다. 오히려 이 장면은 천재성을 증명하기 위해 개인의 정신적·육체적 한계까지 희생해야 했던 현실과 그 과정에서 발생한 고통을 드러낸다고 볼 수 있다. 결국 라흐마니노프의 피아노 협주곡 3번은 영화 속에서 예술적 열정과 광기, 성취와 고통이라는 상반된 요소를 동시에 상징하는 음악으로 기능한다. 음악이 인물의 질환 서사이자 상실의 감각과 맞물리는 양상은 [《힐러리와 재키》](./cho-kwangho.md)에서도 또 다른 결로 확인할 수 있다
 《샤인》 속 데이비드의 질환서사는 성취와 회복을 압박하는 복원 서사의 틀 속에서 정신적 붕괴가 터져 나오는 혼돈 서사로 기울다가, 음악을 통해 자신의 상처를 안고 다시 연주하게 되는 탐구 서사의 결로 이어진다. 특히 라흐마니노프 피아노 협주곡 3번 연주가 절정에 치닫고 무대 뒤에서 쓰러지는 장면은 한계에 몰린 내면의 혼돈을 선명하게 드러낸다. 이 장면에서 거칠고 밀도 높은 협주곡은 단순한 기교 과시가 아니라, 억압된 압박과 붕괴의 감각을 청각적으로 증폭시키는 역할을 한다. 이를 통해 음악은 완치라는 복원 서사의 환상 대신, 고통의 흔적을 지닌 채 살아가는 인물의 서사를 입체적으로 비춘다.
+
+
+## My Funeral Music
+
+I chose [La vita è bella](https://www.youtube.com/watch?v=KB99gDvxyFo&list=RDKB99gDvxyFo&start_radio=1), the soundtrack from the film *Life Is Beautiful*, as the song I would like to be played at my funeral. I believe that death should not always be viewed only as something sad or tragic, and that we should focus more on the life a person has lived rather than simply on its end. Through this music, I hope that people who remember me will think not only of the sadness of my death but also of the precious moments we shared and the beauty of life itself. Ultimately, I think this song is not only a way to mourn someone's death but also a way to celebrate and appreciate the life they lived.
+
+## 나의 장례식 음악
+
+영화 《인생은 아름다워》의 OST인 [La vita è bella](https://www.youtube.com/watch?v=KB99gDvxyFo&list=RDKB99gDvxyFo&start_radio=1)를 내 장례식에서 연주하고 싶은 곡으로 선택했다. 죽음을 반드시 슬픔과 비극의 관점에서만 바라볼 필요는 없으며, 한 사람의 삶이 끝난다는 사실보다 그 사람이 살아온 시간 자체에 더 주목하고 싶기 때문이다. 이 음악을 통해 나를 기억하는 사람들이 죽음의 슬픔에만 머무르기보다 함께했던 소중한 순간들과 삶의 아름다움을 떠올렸으면 좋겠다. 결국 이 곡은 죽음을 애도하기 위한 음악인 동시에, 한 사람의 삶을 긍정하고 기념하기 위한 음악이라고 생각한다.
+
+
