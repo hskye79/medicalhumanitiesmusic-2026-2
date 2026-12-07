@@ -22,6 +22,11 @@ You can watch [a full performance of *Iolanta* by the Royal Swedish Opera](https
 
 <img src="./kong-jisoo.png" alt="A young woman with long brown hair, seen from behind, stands in a dim walled garden at dusk, reaching toward a bush of white roses with a single red rose among them, while a beam of light shines through a half-open wooden gate behind her." style="width:60%;" />
 
+## My Funeral Music
+
+At my funeral, I would like [HANRORO's "Goodbye, My Summer" (시간을 달리네, 2025)](https://youtu.be/tKERw3_ked0?si=VPaEmw48b0f4vdjD) to be played. The song can be heard as the voice of someone left behind after a loss, who keeps the memory of the one who is gone and runs through time to reach them and finally say "I love you." I chose it because I do not want the people I love to stay frozen in grief, but to keep running through their own time with me as a part of them. I want this song to reach my family and friends, so that my funeral feels less like an ending and more like a quiet promise to meet again.
+
+
 # 이올란타
 
 표트르 일리치 차이콥스키(1840–1893)가 작곡하고 동생 모데스트 차이콥스키가 헨리크 헤르츠의 희곡 『르네 왕의 딸』(1845)을 바탕으로 대본을 쓴 단막 서정 오페라 《이올란타》(1892)에서, 공주 이올란타는 앞을 보지 못하지만 아버지 르네 왕이 '보다'와 '빛'이라는 말을 금지한 탓에 자신의 장애를 모른 채 정원에 갇혀 산다. 의사 이븐하키아는 그녀가 자기 상태를 알고 스스로 보기를 원해야만 치료할 수 있다고 말한다. 기사 보데몽이 그녀의 장애를 알게 되고 왕이 치료에 실패하면 그를 처형하겠다고 위협하자, 이올란타는 그를 살리고 싶은 마음에 간절히 보기를 원하게 되고 마침내 시력을 얻는다.
@@ -35,3 +40,7 @@ You can watch [a full performance of *Iolanta* by the Royal Swedish Opera](https
 [스웨덴 왕립 오페라의 《이올란타》 전막 공연](https://youtu.be/IMjVeCDtxG4?si=izuIBE9Q2lqanKqZ)을 감상할 수 있다.
 
 <img src="./kong-jisoo.png" alt="해 질 녘 돌담으로 둘러싸인 어두운 정원에서 긴 갈색 머리의 여인이 뒤돌아선 채 흰 장미 덤불 사이에 핀 빨간 장미 한 송이를 향해 손을 뻗고 있고, 뒤편의 반쯤 열린 나무 문틈으로 한 줄기 빛이 들어온다." style="width:60%;" />
+
+## 나의 장례식 음악
+
+내 장례식에서는 한로로의 [「시간을 달리네(Goodbye, My Summer)」(2025)](https://youtu.be/tKERw3_ked0?si=VPaEmw48b0f4vdjD)가 연주되었으면 한다. 이 곡은 이별 뒤에 남겨진 사람이 떠난 이를 기억하며, 끝내 사랑한다고 전하기 위해 오늘도 시간을 달리는 노래로 들린다. 내가 이 곡을 고른 이유는 내가 사랑하는 사람들이 슬픔 속에 멈춰 있기보다, 나를 마음 한편에 품은 채 각자의 시간을 계속 달려 주기를 바라기 때문이다. 이 노래가 가족과 친구들에게 닿아, 내 장례식이 끝이 아니라 다시 만나자는 조용한 약속처럼 느껴졌으면 좋겠다.
