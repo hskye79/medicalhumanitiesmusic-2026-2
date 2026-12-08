@@ -24,6 +24,10 @@ Watch [Driss dance to “Boogie Wonderland” at Philippe’s birthday party](ht
 
 For a related discussion, see [Hayoung Kwon’s entry on *The King’s Speech*](./kwon-hayoung.md), which examines how music changes the audience’s perception of a voice affected by stuttering. While *The King’s Speech* emphasizes the dignity of a public speech, *The Intouchables* highlights equal participation in shared enjoyment.
 
+## My Funeral Music
+
+At my funeral, I would like Louis Armstrong’s [“What a Wonderful World”](https://www.youtube.com/watch?v=rBrd_3VMC3c) to be played. Its gentle melody and warm voice create the bright, peaceful atmosphere I would want for that gathering. I would like the people who come to remember the ordinary moments we enjoyed together and feel free to smile as well as grieve. For me, this music would express gratitude for a shared life while leaving room for each person’s own feelings.
+
 # 언터처블: 1%의 우정
 
 <img src="./kim-yunsang.png" alt="따뜻한 조명의 방에서 전동 휠체어를 탄 사람이 미소를 지으며 주변에서 춤추는 친구 세 명과 음악을 즐긴다." width="400" />
@@ -39,3 +43,7 @@ For a related discussion, see [Hayoung Kwon’s entry on *The King’s Speech*](
 [필리프의 생일 파티에서 드리스가 「Boogie Wonderland」에 맞춰 춤추는 장면](https://www.youtube.com/watch?v=yxefieJKFPw)을 감상할 수 있다.
 
 관련된 논의로 [권하영의 《킹스 스피치》 글](./kwon-hayoung.md)을 함께 읽을 수 있다. 이 글은 음악이 말더듬이 있는 인물의 목소리를 관객이 받아들이는 방식을 어떻게 바꾸는지 살펴본다. 《킹스 스피치》가 대중 앞에서 하는 연설의 존엄성에 주목한다면, 《언터처블: 1%의 우정》은 함께 즐거움을 나누는 동등한 참여에 주목한다.
+
+## 나의 장례식 음악
+
+내 장례식에서는 루이 암스트롱의 [「What a Wonderful World」](https://www.youtube.com/watch?v=rBrd_3VMC3c)가 연주되었으면 한다. 부드러운 선율과 따뜻한 목소리가 내가 바라는 밝고 평온한 분위기를 만들어 주기 때문이다. 찾아온 사람들이 함께 즐겼던 평범한 순간들을 떠올리며, 슬퍼하면서도 편하게 웃을 수 있으면 좋겠다. 나에게 이 음악은 각자가 느끼는 감정을 존중하면서 함께한 삶에 대한 감사를 전하는 선택이다.
