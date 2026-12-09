@@ -8,9 +8,9 @@ Disease: Autism
 ICD: 6A02
 ---
 
-# Maraton
+# Marathon
 
-In *Marathon* (2005), directed by Jeong Yoon-cheol, Chowon, a twenty-years-old man with autism and the mental age of a five-year-old, plays Chopin’s Waltz in D-flat major, Op. 64 No. 1 (the “Minute Waltz,” Frédéric Chopin, 1810-1849) on the piano. The piece is instrumental and has no lyrics. Chowon, who loves zebras and running, trains with a former marathon runner for the full course while his mother struggles to protect him from the world’s gaze. The waltz’s fast, regular figures mirror the repetition and order that organize Chowon’s daily life, so the music presents his autism as a coherent inner world rather than a deficit. Yet the same brilliance risks reducing him to a gifted “special” talent, which makes the viewer ask whether music in the film reveals his experience or simply makes it easier for the audience to admire.
+In *Marathon* (2005), directed by Jeong Yoon-cheol, Chowon, a twenty-year-old man with autism and the mental age of a five-year-old, plays Chopin’s Waltz in D-flat major, Op. 64 No. 1 (the “Minute Waltz,” Frédéric Chopin, 1810-1849) on the piano. The piece is instrumental and has no lyrics. Chowon, who loves zebras and running, trains with a former marathon runner for the full course while his mother struggles to protect him from the world’s gaze. The waltz’s fast, regular figures mirror the repetition and order that organize Chowon’s daily life, so the music presents his autism as a coherent inner world rather than a deficit. Yet the same brilliance risks reducing him to a gifted “special” talent, which makes the viewer ask whether music in the film reveals his experience or simply makes it easier for the audience to admire.
 
 This scene also recalls [*Keys to the Heart* (2018)](./lee-jungsu.md), another film about autism and the piano.
 
