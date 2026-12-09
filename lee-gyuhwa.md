@@ -8,9 +8,9 @@ Disease: Autism
 ICD: 6A02
 ---
 
-# Maraton
+# Marathon
 
-In *Marathon* (2005), directed by Jeong Yoon-cheol, Chowon, a twenty-years-old man with autism and the mental age of a five-year-old, plays Chopin’s Waltz in D-flat major, Op. 64 No. 1 (the “Minute Waltz,” Frédéric Chopin, 1810-1849) on the piano. The piece is instrumental and has no lyrics. Chowon, who loves zebras and running, trains with a former marathon runner for the full course while his mother struggles to protect him from the world’s gaze. The waltz’s fast, regular figures mirror the repetition and order that organize Chowon’s daily life, so the music presents his autism as a coherent inner world rather than a deficit. Yet the same brilliance risks reducing him to a gifted “special” talent, which makes the viewer ask whether music in the film reveals his experience or simply makes it easier for the audience to admire.
+In *Marathon* (2005), directed by Jeong Yoon-cheol, Chowon, a twenty-year-old man with autism and the mental age of a five-year-old, plays Chopin’s Waltz in D-flat major, Op. 64 No. 1 (the “Minute Waltz,” Frédéric Chopin, 1810-1849) on the piano. The piece is instrumental and has no lyrics. Chowon, who loves zebras and running, trains with a former marathon runner for the full course while his mother struggles to protect him from the world’s gaze. The waltz’s fast, regular figures mirror the repetition and order that organize Chowon’s daily life, so the music presents his autism as a coherent inner world rather than a deficit. Yet the same brilliance risks reducing him to a gifted “special” talent, which makes the viewer ask whether music in the film reveals his experience or simply makes it easier for the audience to admire.
 
 This scene also recalls [*Keys to the Heart* (2018)](./lee-jungsu.md), another film about autism and the piano.
 
@@ -19,6 +19,10 @@ Chowon plays Chopin's Waltz in D-flat major, Op. 64 No. 1 (see [a performance by
 <img src="./lee-gyuhwa.png" alt="A child with ear defenders playing the piano in a room decorated with marathon medals and running memorabilia" style="width:25%;" />
 
 Chowon's illness narrative in Marathon does not stay within a single type but moves from restitution through chaos toward quest. While his mother Kyeong-sook sets a sub-three-hour marathon as her goal to make him run like everyone else, the story takes the form of restitution, but when the coach Jeong-wook tells her not to confuse a child's love with obsession, her plan collapses and the narrative tilts toward chaos. The scene in which Chowon sits at the piano and plays Chopin's Waltz in D-flat major, Op. 64 No. 1 is the ground for reading this shift toward quest. In this scene music becomes a channel through which Chowon expresses, in regular rhythm, what he cannot say in words, and it shows him as the subject of his own story in a way that differs from the restitution standards of record and speed. Music is thus not a backdrop but the device that turns the direction of the narrative from chaos toward quest.
+
+## My Funeral Music
+
+At my funeral, I would like Akdong Musician's ["Orae Nal Orae Bam" (Long Days, Long Nights)](https://www.youtube.com/watch?v=wEQpfil0IYA) to be played. I listened to this song during my school years, when I worried a great deal about my studies, and it comforted me every time. One line in the lyrics says that the singer truly loved someone for a long, long time, and that is exactly what I most want to say to everyone who comes to my funeral. I hope the song can be my last greeting to all the people who came to remember me.
 
 # 말아톤
 
@@ -34,5 +38,9 @@ Chowon's illness narrative in Marathon does not stay within a single type but mo
 <img src="./lee-gyuhwa.png" alt="귀 보호구를 쓴 아이가 마라톤 메달과 러닝 소품으로 꾸며진 방에서 피아노를 치는 모습" style="width:25%;" />
 
 《말아톤》 속 초원의 이야기는 한 가지 유형에 머물지 않고 복원에서 혼돈을 거쳐 탐구로 옮겨 간다. 어머니 경숙이 초원을 남들과 다르지 않게 달리게 하려고 서브쓰리를 목표로 삼는 동안 서사는 복원의 형식을 띠지만, 코치 정욱이 "자식 사랑과 집착을 착각하지 말라"고 말하는 순간 경숙의 계획은 무너지고 이야기는 혼돈으로 기운다. 초원이 피아노 앞에 앉아 쇼팽의 「왈츠 Op. 64 No. 1」을 연주하는 장면은 이 흐름이 탐구로 바뀌는 근거가 된다. 이 장면에서 음악은 초원이 말로 하지 못하는 것을 규칙적인 리듬으로 드러내는 통로가 되어, 기록과 속도라는 복원의 기준과 다른 방식으로 초원을 자기 이야기의 주체로 보이게 한다. 이처럼 음악은 배경이 아니라 서사의 방향을 혼돈에서 탐구 쪽으로 돌려놓는 장치다.
+
+## 나의 장례식 음악
+
+내 장례식에서는 악동뮤지션의 [「오랜 날 오랜 밤」](https://www.youtube.com/watch?v=wEQpfil0IYA)이 연주되었으면 한다. 내가 좋아하는 노래이다. 이 곡은 학창 시절 학업에 대한 고민이 많을 때 즐겨 들었던 노래로, 들을 때마다 큰 위로를 받았다. 또한 오랜 시간 동안 정말 사랑했다고 고백하는 가사는 내가 장례식에 온 사람들에게 가장 해 주고 싶은 말이기도 하다. 그래서 이 곡이 나를 기억하러 와 준 모든 사람에게 전하는 마지막 인사가 되었으면 한다.
 
 
