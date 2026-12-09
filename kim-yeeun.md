@@ -20,7 +20,7 @@ Read through Frank's three narrative types, David's story in this scene sits clo
 
 I'd like Mac Miller's [「Blue World」](https://youtu.be/_GC2wFTCAGY?si=404Pihbhct93MKOy), from his album Circles (2020), to be played at my funeral.
 
-The song opens with a sample of "It's a Blue World" by the 1950s vocal group The Four Freshmen. It then shifts to bouncy drums and a light rhythm, so the mood flips within a single track. The lyrics say that even if the world drives me crazy, I don't have to let the darkness into my house. They lead into a refrain: "one of these days, we'll all get by." I chose this song because it holds sadness and hope together. I want to tell the people who come to see me that they don't need to erase the space I leave, and they don't need to give in to fear or despair.
+Opening with a sample of "It's a Blue World" by the 1950s vocal group The Four Freshmen, the track soon transitions into bouncy drums and an upbeat rhythm, completely shifting its mood midway through. Its lyrics remind us that even when the world drives us crazy, we don't have to let the darkness in, building up to the refrain, "One of these days, we'll all get by." I chose this song for the way it holds sadness and hope together—to tell those who come to say goodbye that they neither have to erase the space I leave behind nor surrender to fear and despair.
 
 # 샤인
 
