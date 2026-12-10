@@ -11,12 +11,12 @@ ICD-11: F31.9
 # Next to Normal
 
 In *Next to Normal* (2009), a rock musical with music by Tom Kitt and book and lyrics by Brian Yorkey, Diana Goodman lives with bipolar disorder, while her family is also affected by her illness and their shared loss. In [*I Miss the Mountains*](https://www.youtube.com/watch?v=E6Vrk75N6QI&list=RDE6Vrk75N6QI&start_radio=1), Diana reflects on how treatment has quieted the emotional highs and lows that once made her feel vividly alive. The “mountains” in the title suggest not only the painful extremes of her mood, but also the intensity and sense of self she associates with them. When Diana sings, “I miss the mountains, I miss the highs and lows,” her longing for the mountains becomes a more specific longing for emotional extremes and for her former experience of herself. The song’s restrained opening gradually builds as the vocals and accompaniment grow more intense, echoing Diana’s desire to feel emotionally vivid again. The song is not simply a rejection of treatment; it conveys the complicated feeling of being helped while also missing something about one’s former experience of oneself. In terms of Arthur Frank’s illness narratives, this moment complicates a restitution narrative: Diana is not simply moving toward restored health, but expressing what she feels treatment has cost her. As the song builds, the focus shifts from controlling symptoms to asking what recovery means from Diana’s perspective. Her family can support her, but they cannot fully experience what these changes feel like from her perspective. [The song therefore invites us to listen to Diana’s account without reducing it either to a rejection of treatment or to a straightforward story of recovery.](./bae-seoyun.md)
- 
-<img src="./cho-soohyun.png" alt="뮤지컬 《넥스트 투 노멀》의 핵심 주제인 정신적 고통과 가족의 상처를 표현한다. 흐릿한 사람의 형상과 복잡하게 얽힌 선은 혼란스러운 내면을, 악보와 음표는 음악을 통한 감정의 표현을 상징한다. 약병과 물컵은 질병과 치료를 나타내며, 전체적으로 고통 속에서도 일상을 살아가는 인간의 모습을 담았다." style="width:50%;"/>
 
 ## My Funeral Music
 
 I would like Erik Satie’s [*Gymnopédie No. 1*](https://www.youtube.com/watch?v=Lg6UNRcZLBw&list=RDLg6UNRcZLBw&start_radio=1) to be played at my funeral. Its gentle, unhurried melody would create a quiet space for people to remember and reflect. I hope the music would bring to mind peaceful moments we shared, rather than only the sadness of saying goodbye.
+ 
+<img src="./cho-soohyun.png" alt="뮤지컬 《넥스트 투 노멀》의 핵심 주제인 정신적 고통과 가족의 상처를 표현한다. 흐릿한 사람의 형상과 복잡하게 얽힌 선은 혼란스러운 내면을, 악보와 음표는 음악을 통한 감정의 표현을 상징한다. 약병과 물컵은 질병과 치료를 나타내며, 전체적으로 고통 속에서도 일상을 살아가는 인간의 모습을 담았다." style="width:50%;"/>
 
 
 # 넥스트 투 노멀
