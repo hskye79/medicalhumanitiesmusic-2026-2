@@ -17,6 +17,7 @@ Quasimodo's story in The Hunchback of Notre Dame is built from several narrative
 <img src="./yeon-sumin.png" alt="There are a big bell and miniature of the Cathedral Notre-Dame inside the bell tower. In contrast, the town holding a festival ouside the bell tower's window is bright." style="width:50%;" />
 
 ## My Funeral Music
+
 I want Jason Mraz's ["I'm Yours"](https://youtu.be/EkHTsc9PU2A?si=LCY_CwDyAyI_HGWn) played at my funeral, not for its lyrics or bright, gentle pop mood, but because of the joyful memory of first tracking it down. When I was a child watching TV with my family, it played as background music on a show, and I fondly remember how eagerly we searched together to identify it. Because its calm, peaceful atmosphere stays steady from start to finish and brings a sense of mental and physical calm, I want to share it with those seeking peace of mind.
 
 # 노틀담의 꼽추
@@ -29,5 +30,5 @@ I want Jason Mraz's ["I'm Yours"](https://youtu.be/EkHTsc9PU2A?si=LCY_CwDyAyI_HG
 <img src="./yeon-sumin.png" alt="어두운 종탑 내부에는 커다란 종과 조그마한 노트르담 대성당 미니어처가 보인다. 창밖의 축제가 한창인 마을의 모습은 한없이 밝다. " style="width:50%;" />
 
 ## 나의 장례식 음악
-나의 장례식에서는 Jason Mraz의 [「I'm Yours」](https://youtu.be/EkHTsc9PU2A?si=LCY_CwDyAyI_HGWn)가 연주되었으면 한다.
-「I'm Yours」는 곡 내내 잔잔하면서도 밝은 분위기로 자신이 당신의 것이라는 가사를 가지고 있는 팝송이다. 나는 이 노래를 곡의 가사나 분위기 때문에 넣고 싶은 것이 아니라, 이 노래를 처음 찾았던 때가 아직도 기억에 남을만큼 즐거웠기 때문에 이 곡이 장례식에서 연주되었으면 좋겠다. 어렸을 때 가족과 함께 텔레비전을 보면서 어느 프로그램의 bgm으로 이 노래가 나왔는데, 나는 이 노래를 알고 싶었고, 가족들과 함께 열심히 찾았던 추억이 있다. 이 노래는 처음부터 끝까지 잔잔하고 평화로운 분위기를 이어나가고 있어 들을 때 심신이 안정되는 느낌이 들기 때문에, 마음의 안정을 찾고 싶은 사람들에게 들려주고 싶은 곡이다. 
+
+나의 장례식에서는 Jason Mraz의 [「I'm Yours」](https://youtu.be/EkHTsc9PU2A?si=LCY_CwDyAyI_HGWn)가 연주되었으면 한다.「I'm Yours」는 곡 내내 잔잔하면서도 밝은 분위기로 자신이 당신의 것이라는 가사를 가지고 있는 팝송이다. 나는 이 노래를 곡의 가사나 분위기 때문에 넣고 싶은 것이 아니라, 이 노래를 처음 찾았던 때가 아직도 기억에 남을만큼 즐거웠기 때문에 이 곡이 장례식에서 연주되었으면 좋겠다. 어렸을 때 가족과 함께 텔레비전을 보면서 어느 프로그램의 bgm으로 이 노래가 나왔는데, 나는 이 노래를 알고 싶었고, 가족들과 함께 열심히 찾았던 추억이 있다. 이 노래는 처음부터 끝까지 잔잔하고 평화로운 분위기를 이어나가고 있어 들을 때 심신이 안정되는 느낌이 들기 때문에, 마음의 안정을 찾고 싶은 사람들에게 들려주고 싶은 곡이다. 
