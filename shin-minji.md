@@ -5,7 +5,7 @@ Genre: Musical
 Music: Le pape des fous
 Composer: Riccardo Cocciante
 Disease: Mucopolysaccharidosis
-ICD: E76.0
+ICD: 5C56.3
 ---
 
 # Notre-Dame de Paris
