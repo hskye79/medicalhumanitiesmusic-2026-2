@@ -18,7 +18,8 @@ This film becomes even more interesting when read alongside [*CODA* (2021)](http
 
 <img src="./kwon-minjae.png" alt="In the closing scene, Ruben switches off the jarring mechanical sounds of his cochlear implants and finally surrenders to pure silence." style="width:25%;" />
 
-I hope OneRepublic's song [I Lived](https://youtu.be/z0rxydSolwU?si=poGB9nFupmXpbsvY) will be played at my funeral. This song is about living life without regrets and finding meaning through various experiences. I chose this song because I hope my funeral will not be just a place of sadness, but also a place where people remember me as someone who truly lived life to the fullest and share happy memories. I especially want my family and friends to hear this song, remember the moments we shared, and feel encouraged to live their own lives without regrets.
+I hope OneRepublic's song [I Lived](https://youtu.be/z0rxydSolwU?si=poGB9nFupmXpbsvY) will be played at my funeral. This song is about living life without regrets and finding meaning through various experiences. I chose this song because I hope my funeral will not be just a place of sadness, but a place where people remember me as someone who truly lived life to the fullest. I especially want my family and friends to hear this song, remember the moments we shared, and understand that rather than dwelling in sadness, they should continue living their own lives without regrets.
+
 # 사운드 오브 메탈
 
 다리우스 마더 감독의《사운드오브메탈(2019)》은 언더그라운드 메탈 밴드 '블랙개먼'의 드러머 '루벤'이 돌발성 난청으로 청력을 잃은 뒤, 인공와우 수술로 소리를 복원하려다 결국 인공와우로 들리는 기계음을 끄고 완전한 침묵을 수용하는 과정을 그린 영화이다. 영화의 오프닝 장면에서 연주되는 곡인 ["Purify"(마가렛 차르디에)](https://www.youtube.com/watch?v=7kT-rSIfXGI&list=RD7kT-rSIfXGI&start_radio=1)는 고막을 찢을 듯한 굉음과 진동으로 주인공의 일상이자 정체성을 구체적으로 묘사한다. 이 곡은 그 자체로 질병의 증상을 노래하지는 않지만, 루벤에게 청각장애를 유발한 물리적 원인으로 짐작되는 소리이자 그가 들리는 몸으로서 누려 온 감각과 정체성을 상징한다. 영화는 오프닝에서 이 곡의 폭발적인 굉음을 온전히 들려주다가, 난청이 발병하는 순간 소리를 먹먹하게 뭉개버리며 관객이 질병의 충격을 직접 지각하게 만드는 역할을 한다. 이 대비는 의학적 진단명인 '돌발성 난청'을 넘어서, 폭발하던 굉음이 하루아침에 차단되었을 때 환자가 느끼는 상실감과 당혹감이라는 주관적 고통을 극적으로 드러낸다. 이 시점의 루벤은 청력 상실을 고쳐야 할 결함으로 받아들이고 인공와우로 예전의 소리를 되찾으려 하며, 그의 질환서사는 이러한 회복을 원함과 함께 시작된다. 그러나 영화 중반 농인 공동체에서 루벤은 농을 고쳐야 할 결함이 아니라 하나의 삶의 방식으로 바라보는 시선을 배운다. 또한 인공와우로 들리는 소리가 과거와는 다른 일그러진 기계음임을 확인한다. 영화에서 루벤이 듣는 인공와우를 통해 들어오는 소리는 과거의 생생한 울림이 사라진 채, 종소리나 사람들의 말소리조차 날카로운 금속성 노이즈와 웅웅거리는 전자음으로 찢어져 들리는 불쾌한 소음에 가깝다. 그래서 마지막에 인공와우를 끄고 침묵을 선택하는 장면은 오프닝의 굉음과 정반대 지점에 놓이며 소리를 되찾아야 한다는 정상의 기준에서 벗어나 침묵을 결핍이 아닌 평온한 상태로 받아들이는 것이다. 
@@ -29,5 +30,4 @@ I hope OneRepublic's song [I Lived](https://youtu.be/z0rxydSolwU?si=poGB9nFupmXp
  
 <img src="./kwon-minjae.png" alt="마지막 장면에서 루벤이 시끄러운 기계음이 들리는 인공와우를 끄고 온전한 침묵을 수용하는 모습" style="width:25%;" />
 
-내 장례식에서는 OneRepublic의 [I Lived](https://youtu.be/z0rxydSolwU?si=poGB9nFupmXpbsvY)가 연주되었으면 한. 이 곡은 후회 없이 자신의 삶을 살아가고, 다양한 경험을 통해 인생의 의미를 찾아가는 내용을 담고 있다. 내가 이 노래를 선택한 이유는 장례식이 단순히 슬퍼하는 자리가 아니라 나를 '정말 자신의 인생을 멋지게 산 사람'이라고 떠올려주었으면 좋겠고, 행복한 기억을 나누는 자리가 되었으면 하기 때문이다. 특히 가족과 친구들에게 들려주고 싶으며, 이 노래를 통해 나와 함께했던 순간들을 떠올리고 각자의 삶도 후회 없이 살아갔으면 좋겠다.
-
+내 장례식에서는 OneRepublic의 [I Lived](https://youtu.be/z0rxydSolwU?si=poGB9nFupmXpbsvY)가 연주되었으면 한다. 이 곡은 후회 없이 자신의 삶을 살아가고, 다양한 경험을 통해 인생의 의미를 찾아가는 내용을 담고 있다. 내가 이 노래를 선택한 이유는 장례식이 단순히 슬퍼하는 자리가 아니라 나를 '정말 자신의 인생을 멋지게 산 사람'이라고 떠올려주었으면 좋겠기 때문이다. 특히 가족과 친구들에게 들려주고 싶으며, 이 노래를 통해 나와 함께했던 순간들을 떠올리고 슬픔에 머무는 것이 아니라 각자의 삶도 후회 없이 살아갔으면 좋겠다고 전해주고 싶다.
