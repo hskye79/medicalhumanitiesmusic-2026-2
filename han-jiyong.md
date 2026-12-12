@@ -15,7 +15,7 @@ Joe Wright's *The Soloist* (2009) tells the story of Ayers, a once-promising Jui
 In terms of Arthur Frank's illness narratives, Ayers's experience can be interpreted as a transition from chaos to quest. His inability to maintain his daily life due to auditory hallucinations caused by schizophrenia reflects a chaos narrative. However, in the scene where he listens to the orchestral performance, Ayers becomes immersed in the music, temporarily escaping his suffering and experiencing his identity as a musician. Here, rather than serving as a means of restitution to his pre-illness state, music functions as a device that allows him to discover meaning in a life lived alongside his illness.
 
 
-<img src="./han-jiyong.png" alt="A man sits in a concert hall with his eyes closed, immersed in music. Multicolored lights surround him as an orchestra performs in the background." style="width:25%;" />
+<img src="./han-jiyong.png" alt="A man sits in a concert hall with his eyes closed, immersed in music. Multicolored lights surround him as an orchestra performs in the background." style="width:25%;" /
 
 ## My Funeral Music
 
