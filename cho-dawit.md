@@ -20,6 +20,14 @@ Jin-tae's illness narrative in *Keys to the Heart* reads less as a restitution n
 
 At my funeral, I would like the hymn ["Higher Ground"](https://www.youtube.com/watch?v=8GzKqgp4cl8), known in Korean as "저 높은 곳을 향하여," to be played. It is a hymn of prayer and aspiration, expressing the desire to press on day by day toward higher ground in faith. I was able to walk this path only because God was always with me and because of the people who walked beside me, and I want to express my gratitude through this song. To my family, friends, and neighbors, I would like to say, "Thank you for being with me." I hope those I leave behind will remember me with hope and thankfulness rather than only sorrow.
 
+## My Questions
+
+1. Q1: Why does Jo-ha begin to understand his brother only after hearing the relentless sound of Jin-tae's "Moonlight" third movement, rather than through words? `Week 6`
+2. Q2: Does this moment of understanding through sound mark the start of a quest narrative that frees Jin-tae from being "someone to be fixed," or does it still carry the restitution expectation that talent offsets disability? `Week 13`
+3. Q3: When I am moved by the talent of a person with a disability, am I listening beside them or merely watching? When a patient's pain sounds beautiful as a love song (["Promise" in *Queen of Tears*](./choi-minji.md)), am I still listening beside the patient? `Week 15`
+
+Why these questions matter: Holding on to them, I hear the "Moonlight" movement not as a display of talent but as sound that one person has offered to another.
+
 # 그것만이 내 세상
 
 영화 《그것만이 내 세상》(2018)에서 최성현 감독은 자폐 스펙트럼 특성을 가진 인물 진태가 음악적 재능을 통해 자신을 표현하는 모습을 보여준다. 특히 이복형 조하가 사라진 진태를 찾는 동안, 진태가 공공장소의 피아노로 [베토벤 「월광」 소나타 3악장](https://www.youtube.com/watch?v=uNRvJujw7ws)을 연주하는 장면이 그렇다. 쉴 새 없이 몰아치는 빠른 아르페지오와 격정적인 리듬은 진태의 뛰어난 기교와 피아노에 대한 깊은 몰입을 들려주고, 음악은 조하가 진태를 이해하기 시작하는 매개가 된다. 이처럼 음악은 진태와 타인을 연결하고 일반적인 대화만으로 전달하기 어려운 그의 경험을 표현한다. 다만 특별한 음악적 재능을 앞세우는 방식에는 한계도 있다. 서번트 능력은 모든 자폐인에게 나타나는 것이 아닌데, 재능을 앞세운 재현은 관객이 장애인에게 천재성을 기대하게 만들어 편견과 낙인을 해소하기보다 강화할 수 있다. 따라서 이 장면은 음악이 서로를 이해하는 통로가 될 수 있음을 보여주는 동시에, 장애인을 재능의 유무가 아니라 한 사람으로 바라보는 태도의 중요성을 생각하게 한다. 또한 이는 단순히 소리를 듣는 것을 넘어 소리 뒤에 있는 사람과 경험에 주의를 기울이는 수업의 개념인 '청취'와도 연결된다. 이러한 해석은 [같은 영화의 다른 음악적 장면을 분석한 글](./jung-jaehwan.md)과 비교해 볼 수 있다.
@@ -31,3 +39,12 @@ At my funeral, I would like the hymn ["Higher Ground"](https://www.youtube.com/w
 ## 나의 장례식 음악
 
 내 장례식에서는 찬송가 491장 [「저 높은 곳을 향하여」](https://www.youtube.com/watch?v=8GzKqgp4cl8)가 연주되었으면 한다. 이 곡은 날마다 기도하며 믿음 안에서 더 높은 곳을 향해 나아가겠다는 고백을 담은 찬송이다. 내가 그 길을 걸어올 수 있었던 것은 늘 함께해 주신 하나님과 곁에서 함께 걸어 준 사람들 덕분이었기에, 이 곡으로 감사의 마음을 전하고 싶다. 특히 나와 함께한 가족과 친구, 이웃들에게 "당신들이 있어 고마웠다"는 말을 대신 들려주고 싶다. 남겨진 이들이 슬픔보다 소망과 감사로 나를 기억해 주면 좋겠다.
+
+## 나의 질문
+
+1. Q1: 진태가 치는 「월광」 3악장의 쉴 새 없이 몰아치는 소리를 들은 조하는, 왜 말이 아니라 이 소리를 듣고서야 동생을 이해하기 시작할까? `Week 6`
+2. Q2: 소리로 진태를 이해하게 되는 이 순간은 진태를 '고쳐야 할 대상'에서 벗어나게 하는 탐구 서사의 시작일까, 아니면 재능이 장애를 상쇄해 준다는 복원 서사의 기대가 여전히 남아 있는 것일까? `Week 13`
+3. Q3: 장애가 있는 사람의 재능에 감동할 때, 나는 그 사람의 곁에서 듣고 있는가, 구경하고 있는가? 환자의 아픔이 사랑 노래로 아름답게 들릴 때([《눈물의 여왕》의 「Promise」](./choi-minji.md))에도 나는 그 곁에서 듣고 있을까? `Week 15`
+
+이 질문이 중요한 이유: 이 질문들을 붙들면 「월광」을 재능의 시연이 아니라 한 사람이 건넨 소리로 듣게 된다.
+
