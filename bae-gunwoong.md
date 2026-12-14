@@ -16,7 +16,17 @@ The illness narrative in Rain Man begins as a chaos narrative but gradually deve
 
 [Rain Man (Original Score) "Iko Iko"](https://www.youtube.com/watch?v=IJj3lTvXeR0&list=RDIJj3lTvXeR0&start_radio=1)
 
+## My Funeral Music
+
 I would like Guns N’ Roses’ [November Rain](https://www.youtube.com/watch?v=8SbUC-UaAxE&list=RD8SbUC-UaAxE&start_radio=1) to be played at my funeral. It is a song I personally love, but I chose it especially because the juxtaposition of the lyrics “Sometimes I need some time on my own” and “Everybody needs somebody” seems to capture a profoundly paradoxical moment: the desire to be alone, while at the same time not wanting to be alone at all.
+
+## My Questions
+
+1. Q1: Could Raymond’s genius be romanticized in a way that creates a sense of relative deprivation among other autistic individuals? This is connected to the film [Keys to the Heart(그것만이 내 세상)](./lee-gahyun.md), which features a piano prodigy with autism. 'Week 2'
+2. Q2: According to Frank’s narrative framework, what kind of narrative do the feelings of deprivation experienced by autistic individuals and those around them typically represent? 'Week 13'
+3. Q3: When someone’s extraordinary good fortune becomes another person’s misfortune, how should I think and act when I find myself positioned somewhere between the two? 'Week 15'
+
+Why these questions are important: These questions help me explore the relationship between ordinariness and exceptionalism, disability and non-disability, and understand where I stand within these interconnected dynamics.
 
 <img src="./bae-gunwoong.png" alt="A landscape set on a twilight road after the rain, where streaks of rain turn into numbers and the stars in the sky form orderly patterns." style="width:75%;" />
 
@@ -28,4 +38,13 @@ I would like Guns N’ Roses’ [November Rain](https://www.youtube.com/watch?v=
 
 [Rain Man (Original Score) "Iko Iko"](https://www.youtube.com/watch?v=IJj3lTvXeR0&list=RDIJj3lTvXeR0&start_radio=1)
 
+## 나의 장례식 음악
 내 장례식에서는 Guns N' Roses의 [November Rain](https://www.youtube.com/watch?v=8SbUC-UaAxE&list=RD8SbUC-UaAxE&start_radio=1)가 연주되었으면 한다. 개인적으로 좋아하는 음악이기도 하며, "Sometimes I need some time in my own", "Everybody needs somebody"라는 가사가 병치되어 혼자가 되길 원하지만 그러길 원치 않는 역설적 순간을 표현하는 것만 같아 이 노래를 선택하였다. 
+
+## 나의 질문
+
+1. Q1: 레이먼드의 천재성이 낭만화되어 타 자폐 환자들에게 상대적 박탈감을 줄 수 있지 않을까? 자폐를 가진 천재 피아니스트를 다룬 영화, ['그것만이 내 세상'](./lee-gahyun.md)과 연결된다. 'week 2'
+2. Q2: 통상적인 자폐 환자들의, 그 주변인의 박탈감은 프랭크의 말로써 어떤 서사를 지니는가? 'week 13'
+3. Q3: 누군가의 특별한 행운이 남의 불행이 될 때, 둘 중 어느 지점에 서있는 나는 어떻게 생각하고 행동하는가? 'week15'
+
+이 질문이 중요한 이유: 이 질문을 통해 평범함과 특별함, 장애와 비장애의 관계성과 어느 곳에 서있는 나를 알 수 있다.
