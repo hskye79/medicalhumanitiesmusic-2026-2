@@ -20,6 +20,14 @@ Arthur's illness narrative begins within the frame of restitution. He meets with
 
 At my funeral, I would like Billy Joel's ["Piano Man"](https://www.youtube.com/watch?v=gxEPV4kolz0) to be played. The song tells of ordinary people at a bar who each carry their own unfinished dreams, yet forget their troubles for a moment as they gather around the piano and sing together. I hope the people who come to say goodbye to me will do the same: rather than grieving alone, they can lean on one another and sing along. Like the piano man in the song, I would like to be remembered as someone who brought people together.
 
+## My Questions
+
+1. Q1: Arthur is shunned on the bus for his uncontrollable laughter, so why, on the staircase, is he surrounded instead by "Hey!", a chant made for a whole crowd to shout along to? `Week 2`
+2. Q2: If my body starts moving to that "Hey!" before I have time to interpret it, is that what Abbate calls drastic listening, and can I still notice the film tying illness to violence while the music has hold of me? `Week 15`
+3. Q3: When music becomes the voice of a person living with mental illness, as in [*Next to Normal*](./park-hamin.md), and when it becomes other people's cheering, as in *Joker*, how does each shape the way society hears mental illness, and which of the two am I quicker to applaud? `Week 3`
+
+Why these questions matter: Holding on to them keeps me from enjoying the staircase scene as mere spectacle and makes me ask whose voice the music is covering and where I am standing as I listen.
+
 # 조커
 
 <img src="./oh-taebin.png" alt="비 내리는 해 질 녘, 주황빛 가로등 아래 오래된 아파트 사이로 젖은 콘크리트 계단이 이어진다. 아래쪽 계단에는 크게 웃는 얼굴의 금 간 하얀 가면이 놓여 있고, 쿵쿵 울리는 비트처럼 희미한 빛의 물결이 계단을 따라 번진다." style="width:50%;" />
@@ -31,3 +39,11 @@ At my funeral, I would like Billy Joel's ["Piano Man"](https://www.youtube.com/w
 ## 나의 장례식 음악
 
 내 장례식에서는 빌리 조엘의 [「Piano Man」](https://www.youtube.com/watch?v=gxEPV4kolz0)이 연주되었으면 한다. 이 곡은 저마다 이루지 못한 꿈을 안고 바에 모인 평범한 사람들이 피아노 곁에 둘러앉아 함께 노래하며 잠시 시름을 잊는 이야기를 담고 있다. 나를 보내러 와 준 사람들도 각자 슬픔에 잠기기보다 서로 기대어 이 노래를 따라 부르기를 바란다. 노래 속 피아노 맨처럼, 나도 사람들을 한자리에 모이게 했던 사람으로 기억되고 싶다.
+
+## 나의 질문
+
+1. Q1: 버스에서는 참을 수 없는 웃음 때문에 외면당하던 아서가, 왜 계단 장면에서는 여럿이 함께 외치도록 만들어진 "Hey!"에 둘러싸이는가? `Week 2`
+2. Q2: 해석할 틈도 없이 내 몸이 먼저 "Hey!"에 박자를 맞춘다면 그것은 아바테가 말한 체험적 듣기일까? 음악에 붙들린 그 순간에도 나는 영화가 병과 폭력을 엮는 방식을 알아차릴 수 있을까? `Week 15`
+3. Q3: [《넥스트 투 노멀》](./park-hamin.md)처럼 음악이 정신질환을 겪는 당사자의 목소리가 될 때와 《조커》처럼 남들의 환호가 될 때, 사회는 정신질환을 각각 어떻게 듣게 되는가? 그리고 나는 둘 중 어느 쪽에 더 쉽게 박수를 보내는가? `Week 3`
+
+이 질문이 중요한 이유: 이 질문들을 붙들면 계단 장면을 짜릿한 볼거리로만 즐기지 않고, 음악이 누구의 목소리를 덮고 있는지와 그 음악을 듣는 내가 어디에 서 있는지를 묻게 된다.
