@@ -20,6 +20,14 @@ Peter's illness narrative in *A Late Quartet* moves from restitution toward ques
 
 At my funeral, I would like ["I'mma Do" (아마두) by Yumdda, Deepflow, Paloalto, The Quiett, and Simon Dominic](https://www.youtube.com/watch?v=LHUAmHYOXFM) to be played. The song came out in the winter of my second year of high school, and hearing it brings back, with the same feeling, the days when I stayed up all night during exam periods, did badly on the test the next day, and still laughed it off with my friends. These days I save it for hard moments, listening sparingly so that those happy memories do not fade. So on that day, when I am finally free, I hope it will be played as much as anyone likes, and that the friends who laughed with me then will listen with a smile rather than sorrow.
 
+## My Questions
+
+1. Q1: After Peter steps away, do the seven unbroken movements embrace his loss, or do they tell the cold fact that the music goes on without him? `Week 6`
+2. Q2: If Adorno heard Beethoven's late works not as reconciliation but as fracture, have I covered that fracture with reconciliation by reading Peter's exit, before the same late quartet, as a quest narrative of accepting loss? `Week 13`
+3. Q3: When a performer can no longer play and leaves the stage, do we listen as witnesses beside them, or consume it as a moving scene, like the return to the stage in [*Shine*](./kim-seonnam.md)? Am I hearing someone's loss only as something moving? `Week 15`
+
+Why these questions matter: Holding on to them, I hear the last scene of *A Late Quartet* not as a beautiful exit but as a place where I stand beside someone and witness what he has lost.
+
 # 마지막 4중주
 
 <img src="./kim-yongmin.png" alt="어두운 무대에서 세 연주자가 바이올린 두 대와 비올라를 연주하고, 따뜻한 조명 아래 비어 있는 넷째 의자에는 첼로가 기대어 있고 활은 보면대에 놓여 있다." style="width:50%;" />
@@ -31,3 +39,11 @@ At my funeral, I would like ["I'mma Do" (아마두) by Yumdda, Deepflow, Paloalt
 ## 나의 장례식 음악
 
 내 장례식에서는 염따, 딥플로우, 팔로알토, 더콰이엇, 사이먼 도미닉의 [「아마두」](https://www.youtube.com/watch?v=LHUAmHYOXFM)가 흘러나왔으면 한다. 고등학교 2학년 겨울에 나온 이 곡을 들으면, 시험 기간에 밤을 새우고 다음 날 시험을 망친 뒤에도 친구들과 낄낄대던 때가 그때의 기분 그대로 떠오른다. 지금은 그 행복했던 시간이 흐려질까 봐 힘들 때만 꺼내 들으며 아껴 두는 곡이다. 그래서 모든 것에서 자유로워진 그날만큼은 이 곡을 마음껏 틀어 주었으면 하고, 그때 함께 웃던 친구들도 슬퍼하기보다 그 시절처럼 웃으며 들어 주었으면 좋겠다.
+
+## 나의 질문
+
+1. Q1: 피터가 물러난 뒤에도 쉬지 않고 이어지는 일곱 악장은 그의 상실을 감싸 주는 소리일까, 아니면 그가 없어도 음악은 계속된다는 냉정한 사실을 들려주는 소리일까? `Week 6`
+2. Q2: 아도르노가 베토벤의 말년 작품을 화해가 아니라 균열로 들었다면, 같은 말년의 곡 앞에서 피터의 퇴장을 '상실을 인정하는 탐구 서사'로 읽은 나는 그 균열을 화해로 덮어 버린 것은 아닐까? `Week 13`
+3. Q3: 연주자가 더는 연주할 수 없게 되어 무대를 내려올 때, 우리는 그 곁에서 지켜보는 증인으로 듣는가, 아니면 [《샤인》](./kim-seonnam.md)의 무대 복귀처럼 감동적인 장면으로 소비하는가? 나는 누군가의 상실을 감동으로만 듣고 있지는 않은가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 《마지막 4중주》의 마지막 장면을 아름다운 퇴장이 아니라, 한 사람이 잃은 것을 곁에서 지켜보는 자리로 듣게 된다.
