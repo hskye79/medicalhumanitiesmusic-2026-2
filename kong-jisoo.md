@@ -2,7 +2,7 @@
 Title: Iolanta
 Year: 1892
 Genre: Opera
-Music: Iolanta
+Music: Introduction (Andante quasi Adagio); No. 1 Iolanta's Arioso; No. 9 Finale
 Composer: Pyotr Ilyich Tchaikovsky (1840–1893)
 Disease: Blindness
 ICD: 9D90.6
@@ -27,7 +27,13 @@ You can watch [a full performance of *Iolanta* by the Royal Swedish Opera](https
 
 At my funeral, I would like [HANRORO's "Goodbye, My Summer" (시간을 달리네, 2025)](https://www.youtube.com/watch?v=tKERw3_ked0) to be played. The song can be heard as the voice of someone left behind, who keeps the memory of the one who is gone and runs through time to finally say "I love you." I chose it because I hope the people I love will not stay frozen in grief, but keep running through their own time with me as a part of them. I want my family and friends to hear it as a quiet promise to meet again rather than an ending.
 
+## My Questions
 
+1. Q1: Is the string-less sound of the Introduction the world Iolanta actually perceives, or a world that sighted listeners imagine as "missing" something? `Week 2`
+2. Q2: If the Arioso's unnamed sorrow is answered at once by the Finale's hymn to light, whose world does that hymn belong to: the one Iolanta wanted, or the wish of those around her who wanted her to "see"? Was she ever given the chance to tell a chaos narrative of her own, in Frank's sense? `Week 13`
+3. Q3: When someone like the drummer in [*Sound of Metal*](./kwon-minjae.md) chooses silence instead of a cure, what must the people who "care" for them let go of for that choice to be heard not as a failure to overcome but as Deaf Gain? Have I ever decided for someone else what they should want, in the name of care? `Week 11`
+
+Why these questions matter: Holding on to them, I hear *Iolanta* not as a beautiful story of healing but as a question of who gets to define disability and who gets to tell its story.
 
 # 이올란타
 
@@ -48,3 +54,11 @@ At my funeral, I would like [HANRORO's "Goodbye, My Summer" (시간을 달리네
 ## 나의 장례식 음악
 
 내 장례식에서는 한로로의 [「시간을 달리네(Goodbye, My Summer)」(2025)](https://www.youtube.com/watch?v=tKERw3_ked0)가 연주되었으면 한다. 이 곡은 남겨진 사람이 떠난 이를 기억하며 끝내 사랑한다고 전하기 위해 오늘도 시간을 달리는 노래로 들린다. 내가 사랑하는 사람들이 슬픔 속에 멈춰 있기보다, 나를 마음 한편에 품은 채 각자의 시간을 계속 달려 주기를 바라서 이 곡을 골랐다. 가족과 친구들에게 이 노래가 끝이 아니라 다시 만나자는 조용한 약속처럼 들렸으면 좋겠다.
+
+## 나의 질문
+
+1. Q1: 현악기 없이 이어지는 〈서주〉의 소리는 이올란타가 실제로 지각하는 세계일까, 아니면 앞을 보는 사람들이 '무언가 빠진' 세계로 상상한 것일까? `Week 2`
+2. Q2: 아리오소의 이름 없는 슬픔이 피날레의 빛의 찬가로 곧바로 응답된다면, 그 찬가는 이올란타가 원한 세계일까, 아니면 그녀를 '보게' 만들고 싶었던 주변 사람들의 소원일까? 이올란타에게 프랭크가 말한 혼돈 서사를 스스로 들려줄 기회는 처음부터 있었던 걸까? `Week 13`
+3. Q3: [《사운드 오브 메탈》](./kwon-minjae.md)의 드러머처럼 누군가 치료 대신 침묵을 고를 때, 그 선택이 '극복의 실패'가 아니라 '농 이득'으로 들리려면 그를 '돌보는' 사람들과 사회는 무엇을 내려놓아야 할까? 나는 돌봄이라는 이름으로 누군가가 무엇을 원해야 하는지 대신 정해 본 적은 없을까? `Week 11`
+
+이 질문이 중요한 이유: 이 질문들을 붙들면 《이올란타》를 아름다운 치유의 이야기가 아니라, 누가 장애를 정의하고 누가 그 이야기를 들려줄 권리를 갖는지에 대한 이야기로 듣게 된다.
