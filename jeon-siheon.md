@@ -20,6 +20,14 @@ Gong-ju's illness narrative in Oasis borrows the form of a restitution narrative
 
 At my funeral, I would like the songs of Cigarettes After Sex to be played, and if I had to choose just one, it would be ["K."](유튜브링크). "K." is a slow song in which a soft, almost whispered voice and a repeating guitar line quietly recall the memory of a past love. The band's songs tend to look back calmly on time that has passed instead of bursting into grief, and I hope my funeral will feel the same way. I would like my friends and family to listen to it and comfortably recall the ordinary moments we shared. If hearing can remain until the very end, as one study suggests, I would like a song like this to be the last thing I hear.
 
+## My Questions
+
+1. Q1: Gong-ju could not sing "Naega Manil" in the karaoke room. Why can she sing it on the empty subway platform only in a body that stands on its own two feet? `Week 2`
+2. Q2: If a love song requires a standing body and clear pronunciation, is this fantasy a restitution narrative in Frank's sense? Can "restitution" even apply to a body one has lived in since birth? (compare [The Soloist](./han-jiyong.md), where music becomes a way to find meaning alongside illness rather than a return to health) `Week 13`
+3. Q3: When I find Gong-ju's imagined song beautiful, am I listening beside her, or am I listening to the Gong-ju I want to see? `Week 15`
+
+Why these questions matter: Holding on to them, I hear "Naega Manil" on the platform as a fantasy offered by someone who could not sing.
+
 ## 오아시스
 
 <img src="./jeon-siheon.png" alt="새벽 2시 48분을 가리키는 시계 아래, 어두운 지하철 승강장의 노란 점자 블록 옆에 빈 휠체어 한 대가 서 있다. 그 위로 굽이치는 오선과 음표들이 떠 있다." style="width:25%;" />
@@ -31,3 +39,12 @@ At my funeral, I would like the songs of Cigarettes After Sex to be played, and 
 ## 나의 장례식 음악
 
 내 장례식에서는 시가렛 애프터 섹스(Cigarettes After Sex)의 노래들이 흘러나왔으면 하고, 그중 한 곡을 고르라면 [「K.」](유튜브링크)를 고르겠다. 「K.」는 느린 템포와 속삭이듯 낮은 목소리, 반복되는 기타 선율 위에서 지나간 사랑의 기억을 담담하게 떠올리는 노래다. 이 밴드의 노래들은 슬픔을 크게 터뜨리기보다 지나간 시간을 조용히 되짚는 쪽에 가깝고, 나는 내 장례식도 그런 분위기였으면 한다. 장례식에 와 준 친구들과 가족이 이 노래를 들으며 나와 함께 보낸 평범한 순간들을 편하게 떠올려 주었으면 좋겠다. 청각이 마지막까지 남을 수 있다는 연구를 떠올리면, 내가 마지막으로 듣는 소리도 이런 노래였으면 한다.
+
+
+## 나의 질문
+
+1. Q1: 노래방에서 끝내 부르지 못한 「내가 만일」을, 공주는 왜 막차가 떠난 지하철역에서 두 발로 선 몸으로만 부를 수 있었을까? `Week 2`
+2. Q2: 서 있는 몸과 또렷한 발음이 있어야 사랑의 노래가 가능하다면, 이 상상은 프랭크가 말한 회복 서사일까? 태어날 때부터 지녀 온 몸에도 '회복'이라는 말이 맞을까? (음악이 병 이전으로 돌아가는 길이 되지 않고 병과 함께 사는 삶의 의미를 찾는 길이 된 [《솔로이스트》](./han-jiyong.md)와 비교) `Week 13`
+3. Q3: 공주의 상상 속 노래를 아름답다고 느낄 때, 나는 공주 곁에서 듣고 있는가, 아니면 내가 보고 싶은 공주를 듣고 있는가? `Week 15`
+
+이 질문이 중요한 이유: 이 질문을 붙들면 지하철역의 「내가 만일」을 부를 수 없던 사람이 건넨 상상으로 듣게 된다.
