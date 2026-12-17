@@ -19,7 +19,18 @@ Helfgott's illness narrative in Shine moves from restitution, collapses into cha
 
 In Shine, the richer the music becomes, the more the audience admires the performance and watches Helfgott from a step removed. In Sound of Metal, the sound thins out and finally disappears, so the audience feels Ruben's muffled, sealed-off world directly. In the end, a film that adds sound shows illness as something beautiful but leaves a distance, while a film that strips sound away gives up that beauty and brings the experience of illness closer to the viewer.
 
-At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1) to be played. I have listened to this song since my last year of high school. Whenever I was exhausted, I would put it on, and it helped me get through the hardest times. I would like to recommend this song to students preparing for exams who have a lot on their minds. If you listen to it when things are at their hardest, it will help you not look back in anger. ## My Funeral Music
+## My Funeral Music
+
+At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1) to be played. I have listened to this song since my last year of high school. Whenever I was exhausted, I would put it on, and it helped me get through the hardest times. I would like to recommend this song to students preparing for exams who have a lot on their minds. If you listen to it when things are at their hardest, it will help you not look back in anger.
+
+## My Questions
+
+1. Q1: When Helfgott collapses right after the Rachmaninoff Third, why does the most brilliant sound coincide with his most painful moment? `Week 3`
+2. Q2: When "Flight of the Bumblebee" speaks in place of his scattered words in the restaurant, has he entered a quest narrative in Frank's sense, or does our admiration keep us from hearing the chaos that remains? `Week 13`
+3. Q3: [Yeeun Kim's entry on Shine](./kim-yeeun.md) hears the music as David's own voice. How would I listen to the pain of someone who has no brilliant performance to offer? `Week 15`
+
+Why these questions matter: They make me ask whether I am listening to a person or only to his talent. They also turn my attention to people whose pain never sounds beautiful.
+
 
 # 샤인
 
@@ -31,4 +42,14 @@ At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://w
 
 《샤인》에서는 음악이 풍성해질수록 관객이 연주에 감탄하며 한 발 떨어져 헬프갓을 바라보게 되지만, 《사운드 오브 메탈》에서는 소리가 줄어들다 사라지면서 관객이 루벤이 겪는 먹먹함을 직접 느끼게 된다. 결국 소리를 더하는 영화는 병을 아름답게 보여 주는 대신 거리감을 남기고, 소리를 덜어내는 영화는 아름다움을 내려놓는 대신 병의 경험을 관객 가까이로 끌어온다.
 
-내 장례식에서는 Oasis의 [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1)가 연주되었으면 좋겠다. 나는 이 곡을 고3 때부터 들었다. 지칠 때마다 들으며 가장 힘들었던 때를 버티게 해준 곡이다. 나는 걱정거리가 많은 수험생들에게 이 노래를 추천하고 싶다. 가장 힘들 때 들으면, 화 속에서 돌아보지 않도록 해 줄 것이다. ## 나의 장례식 음악
+## 나의 장례식 음악
+
+내 장례식에서는 Oasis의 [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1)가 연주되었으면 좋겠다. 나는 이 곡을 고3 때부터 들었다. 지칠 때마다 들으며 가장 힘들었던 때를 버티게 해준 곡이다. 나는 걱정거리가 많은 수험생들에게 이 노래를 추천하고 싶다. 가장 힘들 때 들으면, 화 속에서 돌아보지 않도록 해 줄 것이다.
+
+## 나의 질문
+
+1. Q1: 헬프갓이 「라흐마니노프 협주곡 3번」을 마치고 쓰러지는 장면에서, 가장 화려한 소리는 왜 가장 아픈 순간과 겹칠까? `Week 3`
+2. Q2: 식당의 「왕벌의 비행」이 그의 흩어진 말을 대신할 때, 그는 프랭크가 말한 탐구 서사로 넘어간 것일까, 아니면 우리가 감탄하느라 남아 있는 혼돈을 듣지 못하는 것일까? `Week 13`
+3. Q3: [김예은의 《샤인》 글](./kim-yeeun.md)은 음악을 데이비드 자신의 목소리로 듣는다. 그렇다면 들려줄 뛰어난 연주가 없는 사람의 아픔을 나는 어떻게 들을 것인가? `Week 15`
+
+이 질문이 중요한 이유: 내가 사람의 말을 듣는지, 재능에만 귀 기울이는지 돌아보게 한다. 아름다운 소리가 되지 못하는 아픔에도 눈을 돌리게 한다.
