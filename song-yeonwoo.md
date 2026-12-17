@@ -16,6 +16,13 @@ In The Theory of Everything, Hawking’s illness narrative initially resembles a
 ## My Funeral Music
 The song I would like to have played at my funeral is Ed Sheeran's [「Photograph」](https://www.youtube.com/watch?v=KKQl-pIRQMY&list=RDKKQl-pIRQMY&start_radio=1). Through the image of photographs, the song reflects on moments shared with loved ones and conveys the message that precious memories remain in our hearts even as time passes. Its gentle melody and heartfelt lyrics express the feelings of love, longing, and separation in a sincere way. Through this song, I would like to express my gratitude and love to my family and friends who have been by my side throughout my life. I also hope that when they think of me, they will remember the happy moments we shared rather than focusing only on sadness, and cherish those memories for a long time.
 
+## My Questions 
+1. Q1: In the scene where Hawking's ALS symptoms become clearly apparent, the repetitive harp pattern in “Chalkboard” gradually develops into heavier passages for strings and piano. Why does the music emphasize anxiety and emotional confusion rather than directly expressing physical suffering? How might this approach differ from the way music portrays a character's inner emotions in [another film](./ryu-sanghun.md)? 'Week 9'
+2. Q2: Through Frank's illness narrative framework, Hawking's loss of control over his life initially reflects a chaos narrative, while his efforts to find new ways to communicate and continue his scientific work suggest a transition toward a quest narrative. Does finding new meaning in life after accepting an illness mean escaping chaos, or does it mean learning to embrace chaos as part of one's life? 'Week 13'
+3. Q3: Hawking's story makes us realize that we often view the lives of people with illnesses through the lens of physical loss or recovery. When I think about how I view others who experience illness, do I also tend to focus only on their suffering and whether they recover? How should our social attitudes change so that people living with illness are recognized as individuals with their own full and meaningful lives? 'Week 15'
+
+Why these questions matter: These questions encourage us to view illness not simply as something to overcome, but as an experience that shapes a person's life and identity. They also invite us to reflect on the limitations of our own perspectives when we believe we understand another person's suffering.
+
 <img src="./song-yeonwoo.png" alt="어두운 실내에 휠체어와 하프가 놓여 있고, 황금빛 악보와 음표가 공중을 따라 흐른다. 휠체어 뒤로는 점차 희미해지는 사람의 실루엣이 겹쳐져 있으며, 빛과 어둠의 대비가 질병으로 인한 신체적 변화와 내면의 불안감을 표현한다." style="width:50%;" />
 
 # 사랑에 대한 모든 것
@@ -26,3 +33,12 @@ The song I would like to have played at my funeral is Ed Sheeran's [「Photograp
 ## 나의 장례식 음악
 
 내 장례식에서는 에드 시런(Ed Sheeran)의 [「Photograph」](https://www.youtube.com/watch?v=KKQl-pIRQMY&list=RDKKQl-pIRQMY&start_radio=1)가 연주되었으면 한다. 이 곡은 사진을 통해 사랑하는 사람과 함께했던 순간과 추억을 되새기며 시간이 흘러도 소중한 기억은 마음속에 영원히 남는다는 메시지를 전달한다. 잔잔하고 따뜻한 멜로디와 진솔한 가사는 사랑하는 사람과의 이별과 그리움을 담담하게 표현한다. 나는 이 곡을 통해 지금까지 내 곁에 있어 준 가족과 친구들에게 고마움과 사랑을 전하고 싶다. 또한 나를 떠올릴 때 슬픔에만 머무르기보다는 함께 웃고 행복했던 순간들을 기억하며 우리의 추억을 오래도록 소중히 간직해 주었으면 좋겠다.
+
+## 나의 질문
+1. Q1: 호킹의 ALS 증상이 뚜렷하게 드러나는 장면에서 *Chalkboard*의 반복적인 하프 선율은 점차 무거워지는 현악기와 피아노 선율로 이어진다. 음악은 왜 질병으로 인한 신체적 고통을 직접적으로 표현하기보다 불안과 심리적 혼란을 강조하는 방식을 택했을까? 이 장면을 [다른 영화](./ryu-sanghun.md)에서 음악으로 인물의 내면을 표현한 방식과 비교하면 어떤 차이가 있을까? 'Week 9'
+2. Q2: 프랭크의 질환서사 유형으로 바라볼 때, 호킹이 질병으로 인해 삶의 통제력을 잃는 과정은 혼돈 서사에 해당하지만 이후 새로운 의사소통 방법을 찾고 연구를 이어가는 모습은 탐구 서사로의 전환을 보여준다. 그렇다면 질병을 받아들이고 새로운 삶의 의미를 찾아가는 것은 혼돈에서 벗어나는 것일까, 아니면 혼돈을 삶의 일부로 끌어안는 또 다른 방식일까? 'Week 13'
+3. Q3: 호킹의 이야기를 통해 우리는 질병을 겪는 사람의 삶을 신체적 기능의 상실이나 극복이라는 관점으로 바라보는 데 익숙해져 있음을 발견할 수 있다. 그렇다면 나 역시 타인의 질병을 바라볼 때 그 사람의 고통과 회복 여부에만 집중하고 있지는 않을까? 질병을 겪는 사람을 온전한 삶의 주체로 바라보기 위해 우리 사회의 시선과 태도는 어떻게 달라져야 할까? 'Week 15'
+
+이 질문이 중요한 이유: 이 질문은 질병을 단순히 극복해야 할 대상이 아니라 한 사람의 삶과 정체성에 영향을 미치는 경험으로 바라보게 한다. 또한 타인의 고통을 이해한다고 생각하는 나의 시선이 실제로는 어떤 한계를 가지고 있는지 돌아보게 한다.
+
+
