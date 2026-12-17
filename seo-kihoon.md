@@ -5,7 +5,7 @@ Genre: "Television Drama, Romance"
 Music: "Hold Me Back"
 Composer: "Nam Hye-seung, Park Jin-ho (Jino)"
 Disease: "Unspecified Malignant Brain Tumor"
-ICD: "C71.9"
+ICD: "2A00.5"
 ---
 
 # Queen of Tears
@@ -16,6 +16,16 @@ ICD: "C71.9"
 
 At my funeral, I would like [“Time to Say Goodbye”](https://www.youtube.com/watch?v=EUFae_ZUV8c) by Andrea Bocelli and Sarah Brightman to be played. Although the song conveys the sadness of parting, its majestic melody and powerful vocals suggest that farewell does not necessarily have to be a moment of sorrow alone. I hope that those who remember me will reflect on the time we shared with gratitude rather than focus solely on the sadness of loss. I would like this song to be heard by everyone who has been a part of my life.
 
+## My Questions
+
+1. Q1: Toward the end of Episode 4 of *Queen of Tears*, Hae-in finds herself in an unfamiliar place after a memory lapse and confesses her fear to Hyun-woo. Why is her suffering expressed through “Hold Me Back,” a song about separation and longing? `Week 6`
+
+2. Q2: According to Frank’s typology of illness narratives, Hae-in is in the midst of a chaos narrative in this scene. Yet if the music gives meaning to this chaos through love, who is moving toward a quest narrative, Hae-in herself or the viewers witnessing her suffering? `Week 13`
+
+3. Q3: In [*Uncontrollably Fond*](./jung-jiwoo.md), Shin Joon-young’s suffering following his terminal diagnosis is also conveyed through music about love and separation. Why do I find it easier to empathize with another person’s suffering when it is expressed through a familiar story of love? Would I give the same attention to suffering that cannot be explained through such a story? `Week 15`
+
+Why these questions matter: I felt sad while watching Hae-in’s story, but I found it difficult to distinguish whether my sadness came from empathy for her experience of illness or from the thought that their love might come to an end. These questions make me reconsider what I actually understood when I felt that I understood another person's suffering.
+
 
 # 눈물의 여왕
 
@@ -24,3 +34,13 @@ At my funeral, I would like [“Time to Say Goodbye”](https://www.youtube.com/
 ## 나의 장례식 음악
 
 내 장례식에서는 안드레아 보첼리와 사라 브라이트만의 [「Time to Say Goodbye」](https://www.youtube.com/watch?v=EUFae_ZUV8c)가 연주되었으면 한다. 이 곡은 이별의 슬픔을 담고 있지만, 웅장한 선율과 힘 있는 목소리는 이별이 반드시 슬픔으로만 가득한 순간일 필요는 없다는 느낌을 준다. 나를 기억하는 사람들이 상실의 슬픔에만 머무르기보다 함께했던 시간을 감사한 마음으로 돌아볼 수 있기를 바란다. 나의 삶을 함께했던 모든 사람에게 이 곡을 들려주고 싶다.
+
+## 나의 질문
+
+1. Q1: 《눈물의 여왕》 4화 후반부에서 해인이 기억을 잃고 낯선 장소에 도착한 뒤 현우에게 두려움을 고백할 때, 왜 해인이 겪는 고통은 이별과 그리움을 노래하는 〈멈춰줘〉를 통해 표현되는 것일까? `Week 6`
+
+2. Q2: 프랭크의 질환서사 유형에 따르면 이 장면에서 해인은 혼돈 서사의 한가운데에 있다. 그런데 음악이 이러한 혼돈에 사랑이라는 의미를 부여한다면, 탐구 서사로 나아가고 있는 것은 해인 자신일까, 아니면 해인의 고통을 바라보는 시청자일까? `Week 13`
+
+3. Q3: [《함부로 애틋하게》](./jung-jiwoo.md)에서도 시한부 판정을 받은 신준영의 고통은 사랑과 이별을 노래하는 음악을 통해 전달된다. 나는 왜 타인의 고통이 사랑이라는 익숙한 이야기로 표현될 때 더 쉽게 공감하는 것일까? 그렇다면 그러한 이야기로 설명되지 않는 고통에도 나는 같은 관심을 기울일 수 있을까? `Week 15`
+
+이 질문이 중요한 이유: 나는 해인의 이야기를 보며 슬픔을 느꼈지만, 그 슬픔이 해인이 겪는 질병의 고통에 대한 공감에서 비롯된 것인지, 두 사람의 사랑이 끝날지도 모른다는 안타까움에서 비롯된 것인지 구분하기 어려웠다. 이 질문들은 내가 타인의 고통을 이해했다고 느끼는 순간에 정작 무엇을 이해하고 있었는지 돌아보게 한다.
