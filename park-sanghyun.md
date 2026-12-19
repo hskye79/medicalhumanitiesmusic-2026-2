@@ -19,11 +19,20 @@ Listen to The Caretaker's [Everywhere at the End of Time](https://www.youtube.co
 
 <img src="./park-sanghyun.png" alt="A gramophone needle plays a golden brain holding a tiny ballroom of dancers, while its right side turns gray and crumbles away." style="width:50%;" />
 
-This scene also recalls [Queen of Tears](./seo-kihoon.md).
+It is worth reading alongside [*Queen of Tears*](./seo-kihoon.md), which deals with a malignant brain tumor. Both works use music to convey the fear of losing one's memories of loved ones to a brain disease. However, while "Stop" (멈춰줘) remains intact as a song, guiding viewers' emotions about the couple's relationship as the narrative moves from chaos toward quest, this album lets the song itself fall apart and holds the listener in chaos to the very end.
 
 ## My Funeral Music
 
-At my funeral, I would like Yoo Hae-jun's [「내 소중한 사람에게」](https://youtu.be/VylHFPmG_1w?si=oANNPp7PEm2n2XeU) to be played. I've loved this song since my school days. Whenever my friends and I went to karaoke, I always sang it, and I hummed it so often at home that my family knows it well too. While the melody plays, I imagine my friends will remember the nights we sang it at the top of our lungs, and my family will remember my voice drifting from somewhere in the house. If those memories let them feel that I am still by their side, I could not ask for more. True to its title, I hope this song becomes my final farewell to the people most precious to me.
+At my funeral, I would like Yoo Hae-jun's [「내 소중한 사람에게」](https://youtu.be/VylHFPmG_1w?si=oANNPp7PEm2n2XeU) to be played. It is a lyrical ballad in which the singer pours out the love and gratitude he never managed to express to someone who stayed by his side through every hard moment. I have loved this song since my school days: I never failed to sing it whenever I went to karaoke with friends, and I hummed it so often at home that my family knows it well, too. As the melody plays, my friends will remember the nights we sang it at the top of our lungs, and my family will recall my voice drifting from somewhere in the house. If, in those memories, they can feel that I am still beside them, I could not ask for more. True to its title, I hope this song becomes my final farewell to the people precious to me.
+
+## My Questions
+**Q1.** Through Stages 5 and 6 there is almost nothing but noise; then, at the end of the final track, an organ and something like a choir suddenly return clearly, followed by a minute of silence. When I heard it, the tension left me before I knew it. At a stage where memory is supposedly almost gone, whose heart was it that responded to this "recognizable" sound? `Week 3`
+
+**Q2.** Frank argues that chaos cannot be told from inside suffering. When a composer standing outside places an ending of choir and silence after the chaos, where does this album's chaos narrative belong to the patient, and where does it begin to serve the listener? Linked to [*The Father*](./an-iseong.md) `Week 13`
+
+**Q3.** This album also spread as a "challenge" to endure all six and a half hours to the end. Where does listening to dementia's progression as a test of endurance part ways with bearing the urge to switch it off in order to imagine the patient's place? Is the difference made by the music, or by the listener and the society they belong to? `Week 8`
+
+**Why these questions matter:** These questions make me ask whom my discomfort and relief are really about. Only by not confusing the listener's feelings with the patient's experience can I avoid consuming this music as a spectacle of fear.
 
 # 에브리웨어 앳 디 엔드 오브 타임
 
@@ -37,8 +46,17 @@ At my funeral, I would like Yoo Hae-jun's [「내 소중한 사람에게」](htt
 
 <img src="./park-sanghyun.png" alt="축음기 바늘이 놓인 황금빛 뇌 속에 춤추는 사람들이 보이고, 뇌는 오른쪽으로 갈수록 잿빛으로 부서져 흩어진다." style="width:50%;" />
 
-악성 뇌종양을 다룬 [눈물의 여왕](./seo-kihoon.md)과 함께 읽으면 좋다.
+악성 뇌종양을 다룬 [눈물의 여왕](./seo-kihoon.md)과 함께 읽으면 좋다. 두 작품 모두 뇌 질환으로 사랑하는 사람과의 기억을 잃어 가는 두려움을 음악으로 들려준다. 다만 〈멈춰줘〉는 노래가 온전한 채로 두 사람의 관계에 대한 시청자의 감정을 이끌고 서사도 혼돈에서 탐구로 나아가는 반면, 이 앨범은 노래 자체가 무너지며 청자를 끝까지 혼돈 속에 붙잡아 둔다.
 
 ## 나의 장례식 음악
 
-내 장례식에서는 유해준의 [「내 소중한 사람에게」](https://youtu.be/VylHFPmG_1w?si=oANNPp7PEm2n2XeU)가 연주되었으면 한다. 학생 시절부터 좋아한 곡이라 친구들과 노래방에 가면 빠지지 않고 불렀고, 집에서도 늘 흥얼거려서 가족들 귀에도 익숙하다. 그 선율이 흐르는 동안 친구들은 함께 목청껏 부르던 밤을, 가족들은 집 안 어딘가에서 들려오던 내 목소리를 떠올릴 것이다. 그 기억 속에서 내가 아직 곁에 있다고 느껴 준다면 더 바랄 것이 없겠다. 제목 그대로, 이 곡이 내 소중한 사람들에게 건네는 마지막 인사가 되기를 바란다.
+내 장례식에서는 유해준의 [「내 소중한 사람에게」](https://youtu.be/VylHFPmG_1w?si=oANNPp7PEm2n2XeU)가 연주되었으면 한다. 이 곡은 서정적인 발라드로, 힘든 순간마다 곁을 지켜 준 사람에게 끝내 전하지 못한 사랑과 고마움을 털어놓는 노래다. 학생 시절부터 좋아한 곡이라 친구들과 노래방에 가면 빠지지 않고 불렀고, 집에서도 늘 흥얼거려서 가족들 귀에도 익숙하다. 그 선율이 흐르는 동안 친구들은 함께 목청껏 부르던 밤을, 가족들은 집 안 어딘가에서 들려오던 내 목소리를 떠올릴 것이다. 그 기억 속에서 내가 아직 곁에 있다고 느껴 준다면 더 바랄 것이 없겠다. 제목 그대로, 이 곡이 내 소중한 사람들에게 건네는 마지막 인사가 되기를 바란다.
+
+## 나의 질문
+**Q1.** 5·6단계 내내 노이즈만 이어지다가, 마지막 곡 끝에서 갑자기 오르간과 합창처럼 또렷한 소리가 돌아오고 1분 동안 침묵이 이어진다. 그 소리가 들렸을 때 나도 모르게 긴장이 풀렸다. 기억이 거의 사라졌다는 단계에서 들려온 이 '알아들을 수 있는' 소리에 반응한 것은 누구의 마음이었을까? `Week 3`
+
+**Q2.** 프랭크는 혼돈은 그 한가운데서 이야기될 수 없다고 했다. 바깥에 선 작곡가가 혼돈 끝에 합창과 침묵이라는 '끝'을 놓았을 때, 이 앨범의 혼돈 서사는 어디까지가 환자의 것이고 어디부터가 듣는 사람을 위한 것일까? [더 파더](./an-iseong.md)와 연결 `Week 13`
+
+**Q3.** 이 앨범은 6시간 반을 끝까지 버티는 '챌린지'로 퍼지기도 했다. 치매의 진행을 견디기 시험처럼 듣는 일과, 끄고 싶은 불편함을 견디며 환자의 자리를 상상하는 일은 어디에서 갈라질까? 그 차이를 만드는 것은 음악일까, 듣는 사람과 그 사람이 속한 사회일까? `Week 8`
+
+**이 질문이 중요한 이유:** 이 질문들은 내가 느낀 불편함과 안도감이 누구를 향한 감정인지 되묻게 한다. 듣는 사람의 감정과 아픈 사람의 경험을 섞지 않을 때, 이 음악을 공포의 구경거리로 소비하지 않을 수 있다.
